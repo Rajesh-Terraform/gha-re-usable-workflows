@@ -1,0 +1,13 @@
+name: re usable workflow
+on: 
+  workflow_call:
+
+
+jobs: 
+  grettings:
+    runs-on: ubuntu-latest
+    steps:
+      - name: greeting step
+        run: echo "welcome to re usable workflow"
+
+   

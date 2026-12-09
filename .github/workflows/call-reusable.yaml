@@ -1,0 +1,5 @@
+name: call reusable workflow
+on: push 
+jobs: 
+  call-gretting:
+    uses: ./.github/workflows/reusable.yaml   
