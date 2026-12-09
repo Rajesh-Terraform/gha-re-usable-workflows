@@ -1,6 +1,12 @@
 name: re usable workflow
 on: 
   workflow_call:
+    inputs: 
+       name:
+         description: enter the name
+         required: true
+         type: string  
+
 
 
 jobs: 
@@ -8,6 +14,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: greeting step
-        run: echo "welcome to re usable workflow"
+        run: echo hi ${{ inputs.name }} "welcome to re usable workflow"
 
    
